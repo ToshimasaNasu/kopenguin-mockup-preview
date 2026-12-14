@@ -202,7 +202,7 @@
       "created_at": "2026-12-14",
       "updated_at": "2026-12-14",
       "owner": "未確定",
-      "issue": null,
+      "issue": 9,
       "implementation_status": "unverified",
       "verification_status": "pending",
       "release_status": "not_confirmed",
