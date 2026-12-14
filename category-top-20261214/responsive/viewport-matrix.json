@@ -1,0 +1,1025 @@
+{
+  "profiles": [
+    {
+      "id": "01",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "min": 320,
+      "max": 359,
+      "grid": 4
+    },
+    {
+      "id": "02",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "min": 360,
+      "max": 479,
+      "grid": 4
+    },
+    {
+      "id": "03",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "min": 480,
+      "max": 599,
+      "grid": 4
+    },
+    {
+      "id": "04",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "min": 600,
+      "max": 767,
+      "grid": 8
+    },
+    {
+      "id": "05",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "min": 768,
+      "max": 1023,
+      "grid": 8
+    },
+    {
+      "id": "06",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "min": 1024,
+      "max": 1279,
+      "grid": 12
+    },
+    {
+      "id": "07",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "min": 1280,
+      "max": 1439,
+      "grid": 12
+    },
+    {
+      "id": "08",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "min": 1440,
+      "max": 1919,
+      "grid": 12
+    },
+    {
+      "id": "09",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "min": 1920,
+      "max": 2559,
+      "grid": 16
+    },
+    {
+      "id": "10",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "min": 2560,
+      "max": 3439,
+      "grid": 24
+    },
+    {
+      "id": "11",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "min": 3440,
+      "max": 3839,
+      "grid": 24
+    },
+    {
+      "id": "12",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "min": 3840,
+      "max": null,
+      "grid": 32
+    }
+  ],
+  "existing": [
+    "templates/HT-01.html",
+    "templates/CT-01.html",
+    "templates/CT-02.html",
+    "templates/CT-03.html",
+    "templates/CT-04.html",
+    "templates/CT-05.html",
+    "templates/CT-06.html",
+    "templates/CT-07.html",
+    "templates/CT-08.html",
+    "templates/CT-09.html",
+    "templates/CT-10.html",
+    "templates/LT-01.html",
+    "templates/LT-02.html",
+    "templates/LT-03.html",
+    "templates/LT-04.html",
+    "templates/LT-05.html",
+    "templates/LT-06.html",
+    "templates/DT-01.html",
+    "templates/DT-02.html",
+    "templates/DT-03.html",
+    "templates/DT-04.html",
+    "templates/DT-05.html",
+    "templates/DT-06.html",
+    "templates/DT-07.html",
+    "templates/DT-08.html",
+    "templates/DT-09.html",
+    "templates/DT-10.html",
+    "templates/PT-01.html",
+    "templates/PT-02.html",
+    "templates/PT-03.html",
+    "templates/PT-04.html",
+    "templates/PT-05.html",
+    "templates/ST-01.html",
+    "templates/ST-02.html",
+    "templates/ET-01.html",
+    "nav7/CT-01.html",
+    "nav7/CT-02.html",
+    "nav7/CT-03.html",
+    "nav7/CT-04.html",
+    "nav7/CT-05.html",
+    "nav7/CT-06.html",
+    "nav7/CT-07.html",
+    "nav7/CT-08.html",
+    "nav7/CT-09.html",
+    "nav7/CT-10.html",
+    "summary/CT-01.html",
+    "summary/CT-02.html",
+    "summary/CT-03.html",
+    "summary/CT-04.html",
+    "summary/CT-05.html",
+    "summary/CT-06.html",
+    "summary/CT-07.html",
+    "summary/CT-08.html",
+    "summary/CT-09.html",
+    "summary/CT-10.html",
+    "global-nav/HT-01.html",
+    "global-nav/GNV-02-1.html",
+    "global-nav/GNV-02-2.html",
+    "global-nav/GNV-02-3.html",
+    "global-nav/GNV-03-1.html",
+    "global-nav/GNV-03-2.html",
+    "global-nav/GNV-03-3.html",
+    "global-nav/GNV-04-1.html",
+    "global-nav/GNV-04-2.html",
+    "global-nav/MAP-01.html",
+    "global-nav/MAP-02.html",
+    "global-nav/MAP-03.html",
+    "global-nav/MAP-04.html",
+    "global-nav/MAP-05.html",
+    "global-nav/CT-01.html",
+    "global-nav/CT-02.html",
+    "global-nav/CT-03.html",
+    "global-nav/CT-04.html",
+    "global-nav/CT-05.html",
+    "global-nav/CT-06.html",
+    "global-nav/CT-07.html",
+    "global-nav/CT-08.html",
+    "global-nav/CT-09.html",
+    "global-nav/CT-10.html",
+    "global-nav/LT-01.html",
+    "global-nav/DT-01.html",
+    "header-nav7/GN7-01.html",
+    "header-nav7/GN7-02.html",
+    "header-nav7/GN7-03.html",
+    "header-nav7/GN7-04.html",
+    "header-nav7/GN7-05.html",
+    "header-nav7/GN7-06.html",
+    "header-nav7/GN7-07.html",
+    "header-nav7/GN7-08.html",
+    "header-nav7/GN7-09.html",
+    "header-nav7/GN7-10.html",
+    "footer-nav7/FT7-01.html",
+    "footer-nav7/FT7-02.html",
+    "footer-nav7/FT7-03.html",
+    "footer-nav7/FT7-04.html",
+    "footer-nav7/FT7-05.html",
+    "footer-nav7/FT7-06.html",
+    "footer-nav7/FT7-07.html",
+    "footer-nav7/FT7-08.html",
+    "footer-nav7/FT7-09.html",
+    "footer-nav7/FT7-10.html"
+  ],
+  "new": [
+    {
+      "id": "RWD-HT-01",
+      "family": "HT",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-HT-01.html"
+    },
+    {
+      "id": "RWD-HT-02",
+      "family": "HT",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-HT-02.html"
+    },
+    {
+      "id": "RWD-HT-03",
+      "family": "HT",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-HT-03.html"
+    },
+    {
+      "id": "RWD-HT-04",
+      "family": "HT",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-HT-04.html"
+    },
+    {
+      "id": "RWD-HT-05",
+      "family": "HT",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-HT-05.html"
+    },
+    {
+      "id": "RWD-HT-06",
+      "family": "HT",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-HT-06.html"
+    },
+    {
+      "id": "RWD-HT-07",
+      "family": "HT",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-HT-07.html"
+    },
+    {
+      "id": "RWD-HT-08",
+      "family": "HT",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-HT-08.html"
+    },
+    {
+      "id": "RWD-HT-09",
+      "family": "HT",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-HT-09.html"
+    },
+    {
+      "id": "RWD-HT-10",
+      "family": "HT",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-HT-10.html"
+    },
+    {
+      "id": "RWD-HT-11",
+      "family": "HT",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-HT-11.html"
+    },
+    {
+      "id": "RWD-HT-12",
+      "family": "HT",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-HT-12.html"
+    },
+    {
+      "id": "RWD-CT-01",
+      "family": "CT",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-CT-01.html"
+    },
+    {
+      "id": "RWD-CT-02",
+      "family": "CT",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-CT-02.html"
+    },
+    {
+      "id": "RWD-CT-03",
+      "family": "CT",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-CT-03.html"
+    },
+    {
+      "id": "RWD-CT-04",
+      "family": "CT",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-CT-04.html"
+    },
+    {
+      "id": "RWD-CT-05",
+      "family": "CT",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-CT-05.html"
+    },
+    {
+      "id": "RWD-CT-06",
+      "family": "CT",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-CT-06.html"
+    },
+    {
+      "id": "RWD-CT-07",
+      "family": "CT",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-CT-07.html"
+    },
+    {
+      "id": "RWD-CT-08",
+      "family": "CT",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-CT-08.html"
+    },
+    {
+      "id": "RWD-CT-09",
+      "family": "CT",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-CT-09.html"
+    },
+    {
+      "id": "RWD-CT-10",
+      "family": "CT",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-CT-10.html"
+    },
+    {
+      "id": "RWD-CT-11",
+      "family": "CT",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-CT-11.html"
+    },
+    {
+      "id": "RWD-CT-12",
+      "family": "CT",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-CT-12.html"
+    },
+    {
+      "id": "RWD-LT-01",
+      "family": "LT",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-LT-01.html"
+    },
+    {
+      "id": "RWD-LT-02",
+      "family": "LT",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-LT-02.html"
+    },
+    {
+      "id": "RWD-LT-03",
+      "family": "LT",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-LT-03.html"
+    },
+    {
+      "id": "RWD-LT-04",
+      "family": "LT",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-LT-04.html"
+    },
+    {
+      "id": "RWD-LT-05",
+      "family": "LT",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-LT-05.html"
+    },
+    {
+      "id": "RWD-LT-06",
+      "family": "LT",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-LT-06.html"
+    },
+    {
+      "id": "RWD-LT-07",
+      "family": "LT",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-LT-07.html"
+    },
+    {
+      "id": "RWD-LT-08",
+      "family": "LT",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-LT-08.html"
+    },
+    {
+      "id": "RWD-LT-09",
+      "family": "LT",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-LT-09.html"
+    },
+    {
+      "id": "RWD-LT-10",
+      "family": "LT",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-LT-10.html"
+    },
+    {
+      "id": "RWD-LT-11",
+      "family": "LT",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-LT-11.html"
+    },
+    {
+      "id": "RWD-LT-12",
+      "family": "LT",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-LT-12.html"
+    },
+    {
+      "id": "RWD-TPL-01",
+      "family": "TPL",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-TPL-01.html"
+    },
+    {
+      "id": "RWD-TPL-02",
+      "family": "TPL",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-TPL-02.html"
+    },
+    {
+      "id": "RWD-TPL-03",
+      "family": "TPL",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-TPL-03.html"
+    },
+    {
+      "id": "RWD-TPL-04",
+      "family": "TPL",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-TPL-04.html"
+    },
+    {
+      "id": "RWD-TPL-05",
+      "family": "TPL",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-TPL-05.html"
+    },
+    {
+      "id": "RWD-TPL-06",
+      "family": "TPL",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-TPL-06.html"
+    },
+    {
+      "id": "RWD-TPL-07",
+      "family": "TPL",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-TPL-07.html"
+    },
+    {
+      "id": "RWD-TPL-08",
+      "family": "TPL",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-TPL-08.html"
+    },
+    {
+      "id": "RWD-TPL-09",
+      "family": "TPL",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-TPL-09.html"
+    },
+    {
+      "id": "RWD-TPL-10",
+      "family": "TPL",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-TPL-10.html"
+    },
+    {
+      "id": "RWD-TPL-11",
+      "family": "TPL",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-TPL-11.html"
+    },
+    {
+      "id": "RWD-TPL-12",
+      "family": "TPL",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-TPL-12.html"
+    },
+    {
+      "id": "RWD-PT-01",
+      "family": "PT",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-PT-01.html"
+    },
+    {
+      "id": "RWD-PT-02",
+      "family": "PT",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-PT-02.html"
+    },
+    {
+      "id": "RWD-PT-03",
+      "family": "PT",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-PT-03.html"
+    },
+    {
+      "id": "RWD-PT-04",
+      "family": "PT",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-PT-04.html"
+    },
+    {
+      "id": "RWD-PT-05",
+      "family": "PT",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-PT-05.html"
+    },
+    {
+      "id": "RWD-PT-06",
+      "family": "PT",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-PT-06.html"
+    },
+    {
+      "id": "RWD-PT-07",
+      "family": "PT",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-PT-07.html"
+    },
+    {
+      "id": "RWD-PT-08",
+      "family": "PT",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-PT-08.html"
+    },
+    {
+      "id": "RWD-PT-09",
+      "family": "PT",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-PT-09.html"
+    },
+    {
+      "id": "RWD-PT-10",
+      "family": "PT",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-PT-10.html"
+    },
+    {
+      "id": "RWD-PT-11",
+      "family": "PT",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-PT-11.html"
+    },
+    {
+      "id": "RWD-PT-12",
+      "family": "PT",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-PT-12.html"
+    },
+    {
+      "id": "RWD-MAP-01",
+      "family": "MAP",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-MAP-01.html"
+    },
+    {
+      "id": "RWD-MAP-02",
+      "family": "MAP",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-MAP-02.html"
+    },
+    {
+      "id": "RWD-MAP-03",
+      "family": "MAP",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-MAP-03.html"
+    },
+    {
+      "id": "RWD-MAP-04",
+      "family": "MAP",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-MAP-04.html"
+    },
+    {
+      "id": "RWD-MAP-05",
+      "family": "MAP",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-MAP-05.html"
+    },
+    {
+      "id": "RWD-MAP-06",
+      "family": "MAP",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-MAP-06.html"
+    },
+    {
+      "id": "RWD-MAP-07",
+      "family": "MAP",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-MAP-07.html"
+    },
+    {
+      "id": "RWD-MAP-08",
+      "family": "MAP",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-MAP-08.html"
+    },
+    {
+      "id": "RWD-MAP-09",
+      "family": "MAP",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-MAP-09.html"
+    },
+    {
+      "id": "RWD-MAP-10",
+      "family": "MAP",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-MAP-10.html"
+    },
+    {
+      "id": "RWD-MAP-11",
+      "family": "MAP",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-MAP-11.html"
+    },
+    {
+      "id": "RWD-MAP-12",
+      "family": "MAP",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-MAP-12.html"
+    },
+    {
+      "id": "RWD-GN7-01",
+      "family": "GN7",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-GN7-01.html"
+    },
+    {
+      "id": "RWD-GN7-02",
+      "family": "GN7",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-GN7-02.html"
+    },
+    {
+      "id": "RWD-GN7-03",
+      "family": "GN7",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-GN7-03.html"
+    },
+    {
+      "id": "RWD-GN7-04",
+      "family": "GN7",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-GN7-04.html"
+    },
+    {
+      "id": "RWD-GN7-05",
+      "family": "GN7",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-GN7-05.html"
+    },
+    {
+      "id": "RWD-GN7-06",
+      "family": "GN7",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-GN7-06.html"
+    },
+    {
+      "id": "RWD-GN7-07",
+      "family": "GN7",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-GN7-07.html"
+    },
+    {
+      "id": "RWD-GN7-08",
+      "family": "GN7",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-GN7-08.html"
+    },
+    {
+      "id": "RWD-GN7-09",
+      "family": "GN7",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-GN7-09.html"
+    },
+    {
+      "id": "RWD-GN7-10",
+      "family": "GN7",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-GN7-10.html"
+    },
+    {
+      "id": "RWD-GN7-11",
+      "family": "GN7",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-GN7-11.html"
+    },
+    {
+      "id": "RWD-GN7-12",
+      "family": "GN7",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-GN7-12.html"
+    },
+    {
+      "id": "RWD-FT7-01",
+      "family": "FT7",
+      "width": 320,
+      "height": 568,
+      "label": "小型スマホ",
+      "path": "responsive/RWD-FT7-01.html"
+    },
+    {
+      "id": "RWD-FT7-02",
+      "family": "FT7",
+      "width": 393,
+      "height": 852,
+      "label": "標準スマホ",
+      "path": "responsive/RWD-FT7-02.html"
+    },
+    {
+      "id": "RWD-FT7-03",
+      "family": "FT7",
+      "width": 540,
+      "height": 960,
+      "label": "大型スマホ",
+      "path": "responsive/RWD-FT7-03.html"
+    },
+    {
+      "id": "RWD-FT7-04",
+      "family": "FT7",
+      "width": 600,
+      "height": 960,
+      "label": "小型タブレット",
+      "path": "responsive/RWD-FT7-04.html"
+    },
+    {
+      "id": "RWD-FT7-05",
+      "family": "FT7",
+      "width": 768,
+      "height": 1024,
+      "label": "タブレット",
+      "path": "responsive/RWD-FT7-05.html"
+    },
+    {
+      "id": "RWD-FT7-06",
+      "family": "FT7",
+      "width": 1024,
+      "height": 768,
+      "label": "小型PC",
+      "path": "responsive/RWD-FT7-06.html"
+    },
+    {
+      "id": "RWD-FT7-07",
+      "family": "FT7",
+      "width": 1366,
+      "height": 768,
+      "label": "ノートPC",
+      "path": "responsive/RWD-FT7-07.html"
+    },
+    {
+      "id": "RWD-FT7-08",
+      "family": "FT7",
+      "width": 1440,
+      "height": 900,
+      "label": "標準PC",
+      "path": "responsive/RWD-FT7-08.html"
+    },
+    {
+      "id": "RWD-FT7-09",
+      "family": "FT7",
+      "width": 1920,
+      "height": 1080,
+      "label": "Full HD",
+      "path": "responsive/RWD-FT7-09.html"
+    },
+    {
+      "id": "RWD-FT7-10",
+      "family": "FT7",
+      "width": 2560,
+      "height": 1440,
+      "label": "WQHD",
+      "path": "responsive/RWD-FT7-10.html"
+    },
+    {
+      "id": "RWD-FT7-11",
+      "family": "FT7",
+      "width": 3440,
+      "height": 1440,
+      "label": "ウルトラワイド",
+      "path": "responsive/RWD-FT7-11.html"
+    },
+    {
+      "id": "RWD-FT7-12",
+      "family": "FT7",
+      "width": 3840,
+      "height": 2160,
+      "label": "4K以上",
+      "path": "responsive/RWD-FT7-12.html"
+    }
+  ],
+  "expectedExistingCases": 1212,
+  "expectedNewCases": 96,
+  "extraWidths": [
+    359,
+    360,
+    479,
+    480,
+    599,
+    600,
+    767,
+    768,
+    1023,
+    1024,
+    1279,
+    1280,
+    1439,
+    1440,
+    1919,
+    1920,
+    2559,
+    2560,
+    3439,
+    3440,
+    3839,
+    3840,
+    5120,
+    7680
+  ],
+  "scales": [
+    1,
+    1.25,
+    1.5,
+    2
+  ],
+  "deviceScaleFactors": [
+    1,
+    2,
+    3
+  ],
+  "notes": "CSS viewport first; OS scaling approximations and DPR separate; additional boundary/zoom tests distinct from baseline."
+}

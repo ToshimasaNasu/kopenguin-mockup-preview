@@ -1,0 +1,3 @@
+# 自動検証仕様
+既存101案×12幅=1,212件。新96案×指定幅=96件。さらに上部・下部7階層操作24件。baseline smoke計1,332件。境界値・DPR・表示倍率・回転・ブラウザ別・スクリーンショット比較は追加検証。実行例（Node対応版、repo root）：npm install -D @playwright/test; npx playwright install chromium; python3 -m http.server 8000; 別端末で npx playwright test category-top-20261214/responsive/responsive.spec.mjs。必要ならJSON import対応Node/Playwright構成を調整。サーバー起動・テスト実行は未実施。既存101パスは制作台帳由来で全件存在確認未実施。CIは検証後に導入し本番デプロイと分離する。
+検証項目：HTTP200/ソフト404、全体横はみ出し（表とメニュー内スクロール許容）、JSエラー、リンクと階層分岐、親切替、タッチ44px目標、キーボード・Escape・焦点、広告枠・CLS、LCP/INP実測別管理、スクリーンショット、テンプレート固有のレイアウト。自動テスト実装は基本smokeと7階層遷移のみ。他はClaude Codeが追加し検証。
