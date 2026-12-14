@@ -1,4 +1,4 @@
-# KG-SUM-SPEC-01 — カテゴリサマリ画面基本設計 v1.0
+# KG-SUM-SPEC-01 — カテゴリサマリ画面基本設計 v1.1
 2026-12-14 / Kopenguin.com
 ## 最上位設計思想
 すべてのカテゴリに、配下の知識体系・情報の全体像を確認できる専用サマリを必ず設置。新着記事一覧で代用しない。全体像把握→比較・選択（LT）→詳細理解（既存TPL）。固定ページPTは独立。KG-NAV-SPEC-01の上位方針とする。
@@ -35,3 +35,6 @@ config/{summary-profiles.json,category-mapping.json,navigation-rules.json}
 原本: ./summary/index.html / ./summary/CT-01.html〜CT-10.html
 関連: ./KG-NAV-SPEC-01.md, ./DESIGN-TEMPLATE-SPEC.md
 本番変更は検証・ユーザー承認後。
+
+## 採用仕様 2026-12-15
+[採用決定記録](ADOPTED-DESIGN-20261215.md)のSM-2、SUMバッジ非表示、IM-2/TO-1を適用。代表資料のレビュー、条件付きSUM08/14/15、実データ統合と狭幅表示を検証。

@@ -69,6 +69,34 @@
       "date": "2026-12-14",
       "reason": "User directive: GitHub free only; eliminate Google Cloud and direct Sheets API dependency; GitHub ledger and offline export",
       "source_commit": "7eef8e9bf2ea2646c153739878a847d16e7bb30c"
+    },
+    {
+      "spec_id": "KG-MASTER-SPEC-01",
+      "version": "2.1.0",
+      "date": "2026-12-15",
+      "reason": "Adopted design decision recorded from development Issue #948 and PR #1381; production approval pending",
+      "source_commit": "cc373b95e29c80ddee62b200e3d516ac8f8c4240"
+    },
+    {
+      "spec_id": "KG-SUM-SPEC-01",
+      "version": "1.1.0",
+      "date": "2026-12-15",
+      "reason": "Adopted design decision recorded from development Issue #948 and PR #1381; production approval pending",
+      "source_commit": "cc373b95e29c80ddee62b200e3d516ac8f8c4240"
+    },
+    {
+      "spec_id": "KG-GNV-SPEC-01",
+      "version": "1.2.0",
+      "date": "2026-12-15",
+      "reason": "Adopted design decision recorded from development Issue #948 and PR #1381; production approval pending",
+      "source_commit": "cc373b95e29c80ddee62b200e3d516ac8f8c4240"
+    },
+    {
+      "spec_id": "KG-FT7-SPEC-01",
+      "version": "1.1.0",
+      "date": "2026-12-15",
+      "reason": "Adopted design decision recorded from development Issue #948 and PR #1381; production approval pending",
+      "source_commit": "cc373b95e29c80ddee62b200e3d516ac8f8c4240"
     }
   ]
 }

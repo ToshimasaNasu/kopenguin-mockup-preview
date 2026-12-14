@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-14",
-  "checked_commit": "c171a54676d127d22f13eee2f9adf74963b89b6e",
+  "as_of": "2026-12-15",
+  "checked_commit": "cc373b95e29c80ddee62b200e3d516ac8f8c4240",
   "phases": [
     {
       "id": "P0",
       "title": "現行調査",
       "proposed_owner": "Claude Code・MUSE",
-      "status": "未確認",
+      "status": "1,709カテゴリ・16,281記事取得報告、TPL/GA4未確認",
       "issues": "#3 #8",
       "next": "実カテゴリ・TPL・URL・GA4台帳"
     },
@@ -14,7 +14,7 @@
       "id": "P1",
       "title": "共通データ基盤",
       "proposed_owner": "Claude Code",
-      "status": "未確認",
+      "status": "Lis20作業用複製着手報告、GitHubブランチ未確認",
       "issues": "#3 #4",
       "next": "実カテゴリモデル・キャッシュ・ルーティング"
     },
@@ -22,7 +22,7 @@
       "id": "P2",
       "title": "全カテゴリサマリ",
       "proposed_owner": "Claude Code",
-      "status": "設計・試作登録済",
+      "status": "採用SM-2・全1709件393px合格報告、実装未完了",
       "issues": "#3",
       "next": "実データによる全カテゴリCT・集計"
     },
@@ -30,7 +30,7 @@
       "id": "P3",
       "title": "上下7階層ナビ",
       "proposed_owner": "Claude Code",
-      "status": "設計・試作登録済",
+      "status": "採用案決定、全1709現在地DOM模擬一致報告、実URL検証待ち",
       "issues": "#4 #5 #6",
       "next": "実データ統合・全階層到達性"
     },
@@ -38,7 +38,7 @@
       "id": "P4",
       "title": "テンプレート統合",
       "proposed_owner": "Claude Code・Codex",
-      "status": "設計・試作登録済",
+      "status": "子テーマ実装着手報告、既存TPL/固定ページ回帰待ち",
       "issues": "#7",
       "next": "既存TPL適用・広告・SEO・RWD"
     },
@@ -46,7 +46,7 @@
       "id": "P5",
       "title": "独立品質検証",
       "proposed_owner": "Codex",
-      "status": "コード登録・実行未確認",
+      "status": "225条件＋1709表示合格報告、独立・1332件未確認",
       "issues": "#7",
       "next": "基本1332件＋追加検証の証跡"
     },
@@ -54,7 +54,7 @@
       "id": "P6",
       "title": "公開・台帳管理",
       "proposed_owner": "MUSE",
-      "status": "一部完了",
+      "status": "設計台帳更新、Pages未確認・開発CI障害",
       "issues": "#2 #9",
       "next": "GitHub台帳生成CI成功、Pages公開未確認"
     },
@@ -62,7 +62,7 @@
       "id": "P7",
       "title": "本番反映",
       "proposed_owner": "実行担当・ユーザー",
-      "status": "承認待ち",
+      "status": "本番未実施・承認待ち",
       "issues": "#8",
       "next": "全受入検証・別PR・承認・復旧手順"
     }
@@ -74,5 +74,36 @@
     "fail": 0
   },
   "policy": "GitHub free only",
-  "production_verified": false
+  "production_verified": false,
+  "production_report": {
+    "source": "https://github.com/ToshimasaNasu/Kopenguin_IT/issues/948#issuecomment-7703390795",
+    "adopted_pr": "https://github.com/ToshimasaNasu/Kopenguin_IT/pull/1381",
+    "prs_open_unmerged": [
+      1369,
+      1370,
+      1371,
+      1372,
+      1373,
+      1374,
+      1375,
+      1376,
+      1377,
+      1378,
+      1379,
+      1380,
+      1381
+    ],
+    "ci_run": 49315804528,
+    "ci_conclusion": "failure",
+    "ci_storage_cause_reported": true,
+    "lis20_branch": "feat/kg-nav7-theme-20261215",
+    "lis20_branch_remote_confirmed": false,
+    "categories": 1709,
+    "articles": 16281,
+    "reported_passes": {
+      "viewport_cases": 225,
+      "category_mobile_width": 1709
+    },
+    "independent_verification": false
+  }
 }
