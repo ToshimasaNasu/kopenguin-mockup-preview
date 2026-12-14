@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-14",
+  "checked_commit": "c171a54676d127d22f13eee2f9adf74963b89b6e",
+  "phases": [
+    {
+      "id": "P0",
+      "title": "現行調査",
+      "proposed_owner": "Claude Code・MUSE",
+      "status": "未確認",
+      "issues": "#3 #8",
+      "next": "実カテゴリ・TPL・URL・GA4台帳"
+    },
+    {
+      "id": "P1",
+      "title": "共通データ基盤",
+      "proposed_owner": "Claude Code",
+      "status": "未確認",
+      "issues": "#3 #4",
+      "next": "実カテゴリモデル・キャッシュ・ルーティング"
+    },
+    {
+      "id": "P2",
+      "title": "全カテゴリサマリ",
+      "proposed_owner": "Claude Code",
+      "status": "設計・試作登録済",
+      "issues": "#3",
+      "next": "実データによる全カテゴリCT・集計"
+    },
+    {
+      "id": "P3",
+      "title": "上下7階層ナビ",
+      "proposed_owner": "Claude Code",
+      "status": "設計・試作登録済",
+      "issues": "#4 #5 #6",
+      "next": "実データ統合・全階層到達性"
+    },
+    {
+      "id": "P4",
+      "title": "テンプレート統合",
+      "proposed_owner": "Claude Code・Codex",
+      "status": "設計・試作登録済",
+      "issues": "#7",
+      "next": "既存TPL適用・広告・SEO・RWD"
+    },
+    {
+      "id": "P5",
+      "title": "独立品質検証",
+      "proposed_owner": "Codex",
+      "status": "コード登録・実行未確認",
+      "issues": "#7",
+      "next": "基本1332件＋追加検証の証跡"
+    },
+    {
+      "id": "P6",
+      "title": "公開・台帳管理",
+      "proposed_owner": "MUSE",
+      "status": "一部完了",
+      "issues": "#2 #9",
+      "next": "GitHub台帳生成CI成功、Pages公開未確認"
+    },
+    {
+      "id": "P7",
+      "title": "本番反映",
+      "proposed_owner": "実行担当・ユーザー",
+      "status": "承認待ち",
+      "issues": "#8",
+      "next": "全受入検証・別PR・承認・復旧手順"
+    }
+  ],
+  "spec_ci": {
+    "run": 49281592541,
+    "pass": 12,
+    "pending": 3,
+    "fail": 0
+  },
+  "policy": "GitHub free only",
+  "production_verified": false
+}
