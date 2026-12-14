@@ -1,0 +1,32 @@
+site_name: Kopenguin Design System
+site_description: 仕様書・依存関係・品質管理
+site_url: https://toshimasanasu.github.io/kopenguin-mockup-preview/
+docs_dir: docs
+site_dir: site
+theme:
+  name: material
+  language: ja
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+plugins:
+  - search
+markdown_extensions:
+  - tables
+  - admonition
+  - toc:
+      permalink: true
+nav:
+  - ホーム: index.md
+  - 仕様書:
+      - KG-MASTER-SPEC-01: specs/KG-MASTER-SPEC-01.md
+      - DESIGN-TEMPLATE-SPEC: specs/DESIGN-TEMPLATE-SPEC.md
+      - KG-SUM-SPEC-01: specs/KG-SUM-SPEC-01.md
+      - KG-NAV-SPEC-01: specs/KG-NAV-SPEC-01.md
+      - KG-GNV-SPEC-01: specs/KG-GNV-SPEC-01.md
+      - KG-FT7-SPEC-01: specs/KG-FT7-SPEC-01.md
+      - KG-RWD-SPEC-01: specs/KG-RWD-SPEC-01.md
+      - KG-MGM-SPEC-01: specs/KG-MGM-SPEC-01.md
+  - 依存関係: dependencies.md
+  - 品質検証: quality.md

@@ -1,10 +1,10 @@
 name: Specification integrity
 on:
   pull_request:
-    paths: ['design-system/**','category-top-20261214/**','AGENTS.md','CLAUDE.md','.github/workflows/spec-validation.yml']
+    paths: ['design-system/**','category-top-20261214/**','.github/workflows/spec-validation.yml']
   push:
     branches: [main]
-    paths: ['design-system/**','category-top-20261214/**','AGENTS.md','CLAUDE.md','.github/workflows/spec-validation.yml']
+    paths: ['design-system/**','category-top-20261214/**','.github/workflows/spec-validation.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,13 +17,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: npm install --prefix design-system --ignore-scripts --no-audit --no-fund
       - run: node design-system/scripts/validate-specs.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: node design-system/scripts/sync-google-sheets.mjs > /tmp/spec-sync-preview.json
       - run: node design-system/scripts/generate-spec-index.mjs
+      - run: node design-system/scripts/generate-mkdocs.mjs
+      - run: pip install -r design-system/requirements-docs.txt
+      - run: mkdocs build -f design-system/mkdocs.yml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: specification-report
+          path: design-system/reports/
       - uses: actions/upload-artifact@v4
         with:
-          name: specification-index
-          path: design-system/specs/index.html
+          name: mkdocs-portal
+          path: design-system/site/
