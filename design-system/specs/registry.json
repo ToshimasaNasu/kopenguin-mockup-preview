@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "specs": [
+    {
+      "spec_id": "KG-MASTER-SPEC-01",
+      "title": "統合デザインシステム",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": null,
+      "dependencies": [],
+      "status": "registered",
+      "path": "category-top-20261214/KG-MASTER-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 8,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [],
+      "mockup_count": 0,
+      "supersedes": []
+    },
+    {
+      "spec_id": "DESIGN-TEMPLATE-SPEC",
+      "title": "ページ別テンプレート",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [],
+      "status": "registered",
+      "path": "category-top-20261214/DESIGN-TEMPLATE-SPEC.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 2,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [
+        "category-top-20261214/all-35.html"
+      ],
+      "mockup_count": 35,
+      "supersedes": []
+    },
+    {
+      "spec_id": "KG-SUM-SPEC-01",
+      "title": "全カテゴリサマリ",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [
+        "DESIGN-TEMPLATE-SPEC"
+      ],
+      "status": "registered",
+      "path": "category-top-20261214/KG-SUM-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 3,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [
+        "category-top-20261214/summary/index.html"
+      ],
+      "mockup_count": 10,
+      "supersedes": []
+    },
+    {
+      "spec_id": "KG-NAV-SPEC-01",
+      "title": "カテゴリ7階層",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [
+        "KG-SUM-SPEC-01"
+      ],
+      "status": "registered",
+      "path": "category-top-20261214/KG-NAV-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 2,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [
+        "category-top-20261214/nav7/index.html"
+      ],
+      "mockup_count": 10,
+      "supersedes": []
+    },
+    {
+      "spec_id": "KG-GNV-SPEC-01",
+      "title": "上部・統合ナビ",
+      "version": "1.1.0",
+      "source_version": "1.1",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [
+        "KG-NAV-SPEC-01",
+        "KG-SUM-SPEC-01"
+      ],
+      "status": "registered",
+      "path": "category-top-20261214/KG-GNV-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 5,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [
+        "category-top-20261214/global-nav/index.html",
+        "category-top-20261214/header-nav7/index.html"
+      ],
+      "mockup_count": 36,
+      "supersedes": []
+    },
+    {
+      "spec_id": "KG-FT7-SPEC-01",
+      "title": "下部7階層",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [
+        "KG-GNV-SPEC-01"
+      ],
+      "status": "registered",
+      "path": "category-top-20261214/KG-FT7-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 6,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [
+        "category-top-20261214/footer-nav7/index.html"
+      ],
+      "mockup_count": 10,
+      "supersedes": []
+    },
+    {
+      "spec_id": "KG-RWD-SPEC-01",
+      "title": "レスポンシブ",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [
+        "DESIGN-TEMPLATE-SPEC",
+        "KG-GNV-SPEC-01",
+        "KG-FT7-SPEC-01"
+      ],
+      "status": "registered",
+      "path": "category-top-20261214/KG-RWD-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": 7,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [
+        "category-top-20261214/responsive/responsive.spec.mjs"
+      ],
+      "mockups": [
+        "category-top-20261214/responsive/index.html"
+      ],
+      "mockup_count": 96,
+      "supersedes": []
+    },
+    {
+      "spec_id": "KG-MGM-SPEC-01",
+      "title": "仕様書管理・自動化",
+      "version": "1.0.0",
+      "source_version": "1.0",
+      "parent_spec": "KG-MASTER-SPEC-01",
+      "dependencies": [],
+      "status": "registered",
+      "path": "category-top-20261214/KG-MGM-SPEC-01.md",
+      "created_at": "2026-12-14",
+      "updated_at": "2026-12-14",
+      "owner": "未確定",
+      "issue": null,
+      "implementation_status": "unverified",
+      "verification_status": "pending",
+      "release_status": "not_confirmed",
+      "approval": null,
+      "pull_request": null,
+      "test_cases": [],
+      "mockups": [],
+      "mockup_count": 0,
+      "supersedes": []
+    }
+  ]
+}
