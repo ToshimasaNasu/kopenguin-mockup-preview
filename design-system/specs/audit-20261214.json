@@ -1,0 +1,120 @@
+{
+  "checked_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e",
+  "method": "GitHub connector reads completed in preceding batches; dependency graph checked in this batch",
+  "specifications": [
+    {
+      "id": "KG-MASTER-SPEC-01",
+      "original_path": "category-top-20261214/KG-MASTER-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "DESIGN-TEMPLATE-SPEC",
+      "original_path": "category-top-20261214/DESIGN-TEMPLATE-SPEC.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "KG-SUM-SPEC-01",
+      "original_path": "category-top-20261214/KG-SUM-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "KG-NAV-SPEC-01",
+      "original_path": "category-top-20261214/KG-NAV-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "KG-GNV-SPEC-01",
+      "original_path": "category-top-20261214/KG-GNV-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "KG-FT7-SPEC-01",
+      "original_path": "category-top-20261214/KG-FT7-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "KG-RWD-SPEC-01",
+      "original_path": "category-top-20261214/KG-RWD-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    },
+    {
+      "id": "KG-MGM-SPEC-01",
+      "original_path": "category-top-20261214/KG-MGM-SPEC-01.md",
+      "original_exists": true,
+      "heading_version_match": true
+    }
+  ],
+  "linked_paths": [
+    {
+      "path": "category-top-20261214/all-35.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/summary/index.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/nav7/index.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/global-nav/index.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/header-nav7/index.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/footer-nav7/index.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/responsive/index.html",
+      "exists": true
+    },
+    {
+      "path": "category-top-20261214/responsive/responsive.spec.mjs",
+      "exists": true
+    }
+  ],
+  "issues": [
+    {
+      "number": 8,
+      "exists": true
+    },
+    {
+      "number": 2,
+      "exists": true
+    },
+    {
+      "number": 3,
+      "exists": true
+    },
+    {
+      "number": 5,
+      "exists": true
+    },
+    {
+      "number": 6,
+      "exists": true
+    },
+    {
+      "number": 7,
+      "exists": true
+    },
+    {
+      "number": 9,
+      "exists": true
+    }
+  ],
+  "dependency_errors": [],
+  "scope": "Original/linked file existence and heading version match, Issue existence, graph only; not CI or full JSON Schema validation, not browser/public HTTP/implementation verification"
+}

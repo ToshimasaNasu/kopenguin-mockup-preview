@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "spec_id": "KG-MASTER-SPEC-01",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "DESIGN-TEMPLATE-SPEC",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "KG-SUM-SPEC-01",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "KG-NAV-SPEC-01",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "KG-GNV-SPEC-01",
+      "version": "1.1.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "KG-FT7-SPEC-01",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "KG-RWD-SPEC-01",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    },
+    {
+      "spec_id": "KG-MGM-SPEC-01",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "reason": "Initial registry snapshot; historical changes not reconstructed",
+      "source_commit": "0c66da98c6cd29932517544ff5009ff425b22f9e"
+    }
+  ]
+}
