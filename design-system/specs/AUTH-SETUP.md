@@ -1,2 +1,2 @@
-# 認証付き同期の設定
-Google CloudのWorkload Identity FederationでGitHub OIDCを信頼する設定を作成し、対象repositoryとmainブランチに条件を限定。専用サービスアカウントにトークン発行を許可し、対象スプレッドシートだけ編集権限を付与。GitHub environment specification-sync に承認保護を設定し、変数 KG_WIF_PROVIDER, KG_SHEETS_SERVICE_ACCOUNT, KG_SPREADSHEET_ID を設定。サービスアカウント鍵を作成・登録しない。ActionsのAuthenticated specification syncをmainから手動実行。readback証跡とSPV-12を確認。現在クラウド側権限・変数・環境設定・実行は未確認。通常CIはdry-runのみ。MkDocsはCI artifactとして生成し、既存Pages配信を上書きしない。
+# 廃止済み認証方式
+Google Cloud、WIF、サービスアカウント、Google API認証は採用しない。過去の設定手順はGit履歴にのみ保持。現行方式は SYNC.md。

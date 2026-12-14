@@ -21,10 +21,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm install --prefix design-system --ignore-scripts --no-audit --no-fund
+      - run: node design-system/scripts/export-spec-ledger.mjs
       - run: node design-system/scripts/validate-specs.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - run: node design-system/scripts/sync-google-sheets.mjs > /tmp/spec-sync-preview.json
       - run: node design-system/scripts/generate-spec-index.mjs
       - run: node design-system/scripts/generate-mkdocs.mjs
       - run: pip install -r design-system/requirements-docs.txt
@@ -34,7 +34,9 @@ jobs:
         with:
           name: specification-report
           path: design-system/reports/
+          retention-days: 7
       - uses: actions/upload-artifact@v4
         with:
           name: mkdocs-portal
           path: design-system/site/
+          retention-days: 7

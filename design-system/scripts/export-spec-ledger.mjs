@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const r=JSON.parse(fs.readFileSync('design-system/specs/registry.json','utf8'));
+const headers=['ID','名称','版','状態','GitHub原本','Issue','実装','検証'];
+const rows=r.specs.map(s=>[s.spec_id,s.title,s.version,s.status,'https://github.com/ToshimasaNasu/kopenguin-mockup-preview/blob/main/'+s.path,s.issue?'https://github.com/ToshimasaNasu/kopenguin-mockup-preview/issues/'+s.issue:'',s.implementation_status,s.verification_status]);
+const quote=v=>'"'+String(v).replace(/"/g,'""')+'"';
+const csv=[headers,...rows].map(row=>row.map(quote).join(',')).join('\r\n')+'\r\n';
+fs.mkdirSync('design-system/reports',{recursive:true});
+fs.writeFileSync('design-system/reports/spec-ledger.csv','\uFEFF'+csv);
+fs.writeFileSync('design-system/reports/spec-ledger.json',JSON.stringify({commit:process.env.GITHUB_SHA||null,headers,rows},null,2));
+console.log('Exported '+rows.length+' specification records (offline, no external API).');

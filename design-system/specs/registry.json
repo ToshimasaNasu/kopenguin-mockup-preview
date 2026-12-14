@@ -4,8 +4,8 @@
     {
       "spec_id": "KG-MASTER-SPEC-01",
       "title": "統合デザインシステム",
-      "version": "1.0.0",
-      "source_version": "1.0",
+      "version": "2.0.0",
+      "source_version": "2.0",
       "parent_spec": null,
       "dependencies": [],
       "status": "registered",
@@ -193,8 +193,8 @@
     {
       "spec_id": "KG-MGM-SPEC-01",
       "title": "仕様書管理・自動化",
-      "version": "1.0.0",
-      "source_version": "1.0",
+      "version": "2.0.0",
+      "source_version": "2.0",
       "parent_spec": "KG-MASTER-SPEC-01",
       "dependencies": [],
       "status": "registered",

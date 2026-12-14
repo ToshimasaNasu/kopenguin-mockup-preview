@@ -1,42 +1,19 @@
-name: Authenticated specification sync
+name: Export specification ledger
 on:
   workflow_dispatch:
 permissions:
   contents: read
-  issues: read
-  id-token: write
-concurrency:
-  group: kg-spec-sheets-sync
-  cancel-in-progress: false
 jobs:
-  sync:
-    if: github.ref == 'refs/heads/main'
-    environment: specification-sync
+  export:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --prefix design-system --ignore-scripts --no-audit --no-fund
-      - uses: google-github-actions/auth@v2
-        id: auth
-        with:
-          workload_identity_provider: ${{ vars.KG_WIF_PROVIDER }}
-          service_account: ${{ vars.KG_SHEETS_SERVICE_ACCOUNT }}
-          token_format: access_token
-          access_token_scopes: https://www.googleapis.com/auth/spreadsheets
-          create_credentials_file: false
-      - run: node design-system/scripts/sync-google-sheets.mjs --apply
-        env:
-          KG_SHEETS_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
-          KG_SPREADSHEET_ID: ${{ vars.KG_SPREADSHEET_ID }}
-      - run: node design-system/scripts/validate-specs.mjs
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-          KG_SYNC_EVIDENCE: design-system/reports/sync-evidence.json
+      - run: node design-system/scripts/export-spec-ledger.mjs
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
-          name: authenticated-sync-evidence
+          name: specification-ledger
           path: design-system/reports/
+          retention-days: 7
